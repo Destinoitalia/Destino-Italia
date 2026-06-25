@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Destino Itália — O portal premium para brasileiros que sonham em viver, trabalhar, estudar e construir uma nova vida na Itália. Experiência real de quem passou por isso.">
+  <meta name="keywords" content="morar na Itália, trabalhar na Itália, aprender italiano, brasileiros na Itália, vida na Europa, emprego Itália, Mondovì">
+  <meta name="author" content="Mauro — Destino Itália">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Destino Itália — Seu sonho italiano começa aqui">
+  <meta property="og:description" content="Uma jornada real para ajudar brasileiros a viver, trabalhar e crescer na Itália.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?w=1200&q=80">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Destino Itália — Seu sonho italiano começa aqui">
+  <meta name="twitter:description" content="Guias práticos, experiência real e orientação premium para brasileiros que querem morar na Itália.">
+  <link rel="canonical" href="index.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>Destino Itália — Seu sonho italiano começa aqui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Destino Itália",
+    "description": "Portal premium para brasileiros que querem morar, trabalhar, estudar e construir uma vida na Itália com orientação real.",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Person",
+      "name": "Mauro",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mondovì",
+        "addressRegion": "Piemonte",
+        "addressCountry": "IT"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Destino Itália"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Cinematic Intro -->
+  <div class="cinema-intro" id="cinema-intro">
+    <div class="cinema-black"></div>
+
+    <div class="cinema-content">
+      <h1 class="cinema-logo">
+        <span>Preparação cria oportunidades</span>
+        DESTINO ITÁLIA
+      </h1>
+      <p class="cinema-tagline">Informação real para brasileiros que querem construir uma vida na Itália.</p>
+      <button class="btn btn-gold btn-lg" id="start-journey">Começar Jornada</button>
+    </div>
+
+    <div class="journey-scene" id="journey-scene" aria-hidden="true">
+      <div class="journey-map-wrap" id="journey-map-wrap">
+        <svg class="journey-map" viewBox="0 0 800 420" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <ellipse class="journey-land" cx="150" cy="295" rx="110" ry="72" />
+          <ellipse class="journey-land" cx="590" cy="185" rx="85" ry="58" />
+          <path id="route-path" class="journey-route" d="M 115 285 C 210 195, 330 235, 430 205 S 545 168, 580 148" />
+          <circle class="journey-dot" cx="115" cy="285" r="6" />
+          <circle class="journey-dot" cx="430" cy="205" r="5" />
+          <circle class="journey-dot" cx="520" cy="178" r="5" />
+          <circle class="journey-dot journey-dot-dest" cx="580" cy="148" r="6" />
+        </svg>
+        <svg class="journey-plane" id="journey-plane" viewBox="0 0 80 80" aria-hidden="true">
+          <path d="M40 6 L44 30 L74 36 L44 42 L40 74 L36 42 L6 36 L36 30 Z" />
+        </svg>
+        <div class="journey-labels">
+          <span class="journey-label" style="left:10%;top:62%">Guarulhos<em>São Paulo</em></span>
+          <span class="journey-label" style="left:48%;top:42%">Roma</span>
+          <span class="journey-label" style="left:58%;top:34%">Torino</span>
+          <span class="journey-label" style="left:66%;top:26%">Mondovì</span>
+        </div>
+      </div>
+      <p class="journey-date">15 de fevereiro de 2018</p>
+    </div>
+    <p class="journey-phrase" id="journey-phrase">Uma jornada que mudou minha vida.</p>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content" id="main-content">
+
+    <nav class="nav" id="nav">
+      <div class="container nav-inner">
+        <a href="index.html" class="nav-logo" aria-label="Destino Itália - início">
+          <span class="nav-logo-slot"><span class="nav-logo-fallback">DI</span></span>
+          Destino Itália
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button>
+        <div class="nav-links" id="nav-links">
+          <a href="historia.html">História</a>
+          <a href="trabalho.html">Trabalho</a>
+          <a href="italiano.html">Italiano</a>
+          <a href="estudos.html">Estudos</a>
+          <a href="financas.html">Finanças</a>
+          <a href="vida-na-italia.html">Vida</a>
+          <a href="blog.html">Blog</a>
+          <a href="contato.html" class="btn btn-gold btn-sm">Contato</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?w=1400&q=75&fm=webp&auto=format&fit=crop');"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="reveal">
+          <div class="hero-eyebrow">🇮🇹 Mondovì, Piemonte · Desde 2018</div>
+          <h1>Viver na Itália começa com <span class="text-gradient">informação séria, preparo e direção</span></h1>
+          <p class="lead">Guias claros, experiência real e orientação prática para brasileiros que querem trabalhar, estudar, se adaptar e construir uma vida melhor na Itália sem cair em promessas vazias.</p>
+          <div class="hero-actions">
+            <a href="trabalho.html" class="btn btn-gold btn-lg">Ver Guias Práticos</a>
+            <a href="historia.html" class="btn btn-ghost btn-lg">Conhecer o Projeto</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-value">Desde 2018</div>
+              <div class="hero-stat-label">Vivendo a adaptação real de brasileiro na Itália</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">Trabalho</div>
+              <div class="hero-stat-label">Experiência prática com currículo, entrevistas e indústria</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">Estudos</div>
+              <div class="hero-stat-label">Rotina com faculdade online, idioma e crescimento pessoal</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote -->
+    <div class="quote-banner reveal">
+      <p>"Cada história é única. As oportunidades existem, mas cabe a cada pessoa se preparar para aproveitá-las."</p>
+      <div class="gold-line"></div>
+    </div>
+
+    <section class="section section-sm">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Autoridade</span>
+          <h2>Informação real para decisões importantes</h2>
+          <p class="lead">O Destino Itália foi criado para unir experiência real, linguagem simples e orientação prática para quem não quer improvisar uma mudança de vida.</p>
+        </div>
+        <div class="trust-grid">
+          <div class="trust-card reveal" data-icon="🇮🇹">
+            <h3>Vivência na Itália</h3>
+            <p>Conteúdo criado por quem vive em Mondovì, no Piemonte, e conhece a adaptação por dentro.</p>
+          </div>
+          <div class="trust-card reveal reveal-delay-1" data-icon="🧭">
+            <h3>Orientação prática</h3>
+            <p>Trabalho, idioma, estudos, moradia, finanças e vida cotidiana explicados de forma direta.</p>
+          </div>
+          <div class="trust-card reveal reveal-delay-2" data-icon="⚖️">
+            <h3>Sem promessas fáceis</h3>
+            <p>O objetivo é preparar melhor, mostrar caminhos reais e evitar expectativas perigosas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Premium Cards -->
+    <section class="section" id="explore">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Explore</span>
+          <h2>O que você procura?</h2>
+          <p class="lead">Tudo o que eu gostaria de ter aprendido quando cheguei à Itália — organizado para você.</p>
+        </div>
+        <div class="cards-grid">
+          <a href="trabalho.html" class="premium-card premium-card-img reveal">
+            <div class="premium-card-image">
+              <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=70&fm=webp&auto=format&fit=crop" alt="Ambiente profissional moderno representando trabalho na Itália" width="600" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="premium-card-body">
+              <div class="premium-card-icon">💼</div>
+              <h3>Trabalho</h3>
+              <p>Currículo, entrevistas, agências e minha experiência real conseguindo emprego na Itália.</p>
+              <span class="premium-card-link">Explorar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </a>
+          <a href="italiano.html" class="premium-card premium-card-img reveal reveal-delay-1">
+            <div class="premium-card-image">
+              <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&q=70&fm=webp&auto=format&fit=crop" alt="Café e estudo representando aprendizado do italiano" width="600" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="premium-card-body">
+              <div class="premium-card-icon">🗣️</div>
+              <h3>Italiano</h3>
+              <p>Filmes, séries, livros, aplicativos e dicas para aprender o idioma na prática.</p>
+              <span class="premium-card-link">Explorar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </a>
+          <a href="estudos.html" class="premium-card premium-card-img reveal reveal-delay-2">
+            <div class="premium-card-image">
+              <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&q=70&fm=webp&auto=format&fit=crop" alt="Estudantes em formação acadêmica" width="600" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="premium-card-body">
+              <div class="premium-card-icon">🎓</div>
+              <h3>Estudos</h3>
+              <p>Scuola superiore, universidades, faculdade online e cursos profissionais.</p>
+              <span class="premium-card-link">Explorar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </a>
+          <a href="financas.html" class="premium-card premium-card-img reveal reveal-delay-3">
+            <div class="premium-card-image">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=70&fm=webp&auto=format&fit=crop" alt="Planejamento financeiro e investimentos" width="600" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="premium-card-body">
+              <div class="premium-card-icon">💰</div>
+              <h3>Finanças</h3>
+              <p>Reserva de emergência, mentalidade financeira, ETFs e como guardar dinheiro.</p>
+              <span class="premium-card-link">Explorar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </a>
+          <a href="vida-na-italia.html" class="premium-card premium-card-img reveal reveal-delay-4">
+            <div class="premium-card-image">
+              <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=600&q=70&fm=webp&auto=format&fit=crop" alt="Paisagem italiana representando vida na Itália" width="600" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="premium-card-body">
+              <div class="premium-card-icon">🏡</div>
+              <h3>Vida na Itália</h3>
+              <p>Custos, cultura, transporte, segurança, cidades e experiência real de morar aqui.</p>
+              <span class="premium-card-link">Explorar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </a>
+          <a href="blog.html" class="premium-card premium-card-img reveal reveal-delay-5">
+            <div class="premium-card-image">
+              <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&q=70&fm=webp&auto=format&fit=crop" alt="Caderno aberto para artigos e guias do blog" width="600" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="premium-card-body">
+              <div class="premium-card-icon">📝</div>
+              <h3>Blog</h3>
+              <p>Artigos sobre trabalho, idioma, estudos, finanças e vida na Itália.</p>
+              <span class="premium-card-link">Explorar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </a>
+          <a href="contato.html" class="premium-card premium-card-img reveal reveal-delay-6">
+            <div class="premium-card-image">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=70&fm=webp&auto=format&fit=crop" alt="Pessoa em atendimento profissional para contato" width="600" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="premium-card-body">
+              <div class="premium-card-icon">✉️</div>
+              <h3>Contato</h3>
+              <p>Envie sua mensagem — compartilho minha experiência com honestidade e empatia.</p>
+              <span class="premium-card-link">Fale comigo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="section section-dark" id="jornada">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Trajetória</span>
+          <h2>Uma jornada que virou orientação</h2>
+          <p class="lead">Do Brasil a Mondovì, cada etapa mostrou uma verdade simples: preparação cria oportunidades.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item featured reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">
+              <span>15 de fevereiro de 2018</span>
+              <strong>Chegada</strong>
+            </div>
+            <div class="timeline-content">
+              <h3>Cheguei à Itália aos 13 anos</h3>
+              <p>Vim do Brasil com minha família. Peguei o voo de Guarulhos para Roma e depois fui até Torino. Hoje moro em Mondovì, no Piemonte.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date"><span>2018–2019</span><strong>Idioma</strong></div>
+            <div class="timeline-content">
+              <h3>Aprendi italiano</h3>
+              <p>Tinha feito curso básico no Brasil, mas a prática era outra. A escola me ajudou muito — e também filmes, séries, desenhos, livros e conversas diárias.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal reveal-delay-1">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date"><span>Adaptação</span><strong>Cultura</strong></div>
+            <div class="timeline-content">
+              <h3>Me adaptei à cultura</h3>
+              <p>Aprendi a entender os italianos, respeitar costumes locais e construir minha identidade entre duas culturas.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal reveal-delay-2">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date"><span>Formação</span><strong>Escola</strong></div>
+            <div class="timeline-content">
+              <h3>Concluí a scuola superiore</h3>
+              <p>Terminei a escola secundária italiana — base sólida para idioma, formação e integração.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal reveal-delay-3">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date"><span>Trabalho</span><strong>Emprego</strong></div>
+            <div class="timeline-content">
+              <h3>Consegui meu primeiro emprego</h3>
+              <p>Entreguei currículos pessoalmente, pesquisei empresas antes das entrevistas e fui chamado rapidamente. Hoje trabalho como operaio e ganho mais de 2 mil euros por mês.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal reveal-delay-4">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date"><span>Universidade</span><strong>Estudos</strong></div>
+            <div class="timeline-content">
+              <h3>Entrei na faculdade online</h3>
+              <p>Faço Ingegneria della Produzione Industriale pela eCampus, conciliando faculdade online, trabalho, rotina e projetos pessoais com disciplina.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal reveal-delay-5">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date"><span>Hoje</span><strong>Projeto</strong></div>
+            <div class="timeline-content">
+              <h3>Nasceu o Destino Itália</h3>
+              <p>Uma marca criada para transformar vivência real em orientação clara para brasileiros que querem viver, trabalhar, estudar e crescer na Itália.</p>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-64 reveal">
+          <a href="historia.html" class="btn btn-outline btn-lg">Ler história completa</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Book Section -->
+    <section class="section section-sm">
+      <div class="container">
+        <div class="book-section reveal">
+          <div class="book-inner">
+            <div class="book-visual lazy-bg" data-bg="https://images.unsplash.com/photo-1499856871958-5b96275439d2?w=600&q=70&fm=webp&auto=format&fit=crop">
+              <div class="book-mockup">
+                <div class="book-mockup-title">DESTINO<br>ITÁLIA</div>
+                <div class="book-mockup-sub">Em breve</div>
+              </div>
+            </div>
+            <div class="book-content">
+              <span class="book-badge">Livro oficial</span>
+              <h2>Destino Itália em formato de livro</h2>
+              <p>Um guia em construção com histórias reais, lições práticas e orientação organizada para quem quer se preparar melhor antes de dar grandes passos.</p>
+              <a href="contato.html" class="btn btn-gold">Quero ser avisado</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section-dark text-center">
+      <div class="container reveal">
+        <span class="section-label">Comece agora</span>
+        <h2 class="mb-24">Preparação <span class="text-gradient">cria oportunidades</span></h2>
+        <p class="lead max-560 mb-40">Organize seus próximos passos com informação real, calma e direção.</p>
+        <a href="historia.html" class="btn btn-gold btn-lg">Ler Minha História</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="nav-logo" aria-label="Destino Itália - início"><span class="nav-logo-slot"><span class="nav-logo-fallback">DI</span></span> Destino Itália</a>
+            <p>Portal criado por Mauro — brasileiro que vive em Mondovì, Itália. Experiência real, orientação honesta.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Conteúdo</h4>
+            <a href="trabalho.html">Trabalho</a>
+            <a href="italiano.html">Italiano</a>
+            <a href="estudos.html">Estudos</a>
+            <a href="financas.html">Finanças</a>
+            <a href="vida-na-italia.html">Vida na Itália</a>
+          </div>
+          <div class="footer-col">
+            <h4>Projeto</h4>
+            <a href="historia.html">Minha História</a>
+            <a href="blog.html">Blog</a>
+            <a href="contato.html">Contato</a>
+          </div>
+          <div class="footer-col">
+            <h4>Rota</h4>
+            <span class="footer-route-item">🇧🇷 Guarulhos</span>
+            <span class="footer-route-item">Roma</span>
+            <span class="footer-route-item">Torino</span>
+            <span class="footer-route-item">Mondovì 🇮🇹</span>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Destino Itália. Todos os direitos reservados.</span>
+          <div class="footer-flags">🇧🇷 → 🇮🇹</div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
