@@ -1,12 +1,73 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>index.html</loc><priority>1.0</priority></url>
   <url><loc>historia.html</loc><priority>0.8</priority></url>
   <url><loc>trabalho.html</loc><priority>0.9</priority></url>
+  <url><loc>historia-destino-italia.html</loc><priority>0.8</priority></url>
+  <url><loc>historia-aprendizados.html</loc><priority>0.8</priority></url>
+  <url><loc>historia-chegada.html</loc><priority>0.8</priority></url>
+  <url><loc>historia-desafios.html</loc><priority>0.8</priority></url>
+  <url><loc>historia-preparacao.html</loc><priority>0.8</priority></url>
+  <url><loc>historia-decisao-italia.html</loc><priority>0.8</priority></url>
+  <url><loc>historia-quem-sou.html</loc><priority>0.8</priority></url>
   <url><loc>italiano.html</loc><priority>0.9</priority></url>
+  <url><loc>italiano-filmes.html</loc><priority>0.8</priority></url>
+  <url><loc>italiano-series.html</loc><priority>0.8</priority></url>
+  <url><loc>italiano-livros.html</loc><priority>0.8</priority></url>
+  <url><loc>italiano-aplicativos.html</loc><priority>0.8</priority></url>
+  <url><loc>italiano-musica.html</loc><priority>0.8</priority></url>
+  <url><loc>italiano-conversacao.html</loc><priority>0.8</priority></url>
+  <url><loc>italiano-plano-estudos.html</loc><priority>0.8</priority></url>
+  <url><loc>trabalho-mercado.html</loc><priority>0.8</priority></url>
+  <url><loc>trabalho-salario.html</loc><priority>0.8</priority></url>
+  <url><loc>trabalho-experiencia.html</loc><priority>0.8</priority></url>
+  <url><loc>trabalho-entrevista.html</loc><priority>0.8</priority></url>
+  <url><loc>trabalho-agencias.html</loc><priority>0.8</priority></url>
+  <url><loc>trabalho-vagas.html</loc><priority>0.8</priority></url>
+  <url><loc>trabalho-curriculo.html</loc><priority>0.8</priority></url>
   <url><loc>estudos.html</loc><priority>0.8</priority></url>
+  <url><loc>estudos-escolas.html</loc><priority>0.8</priority></url>
+  <url><loc>estudos-universidades.html</loc><priority>0.8</priority></url>
+  <url><loc>estudos-bolsas.html</loc><priority>0.8</priority></url>
+  <url><loc>estudos-documentos.html</loc><priority>0.8</priority></url>
+  <url><loc>estudos-faculdade-online.html</loc><priority>0.8</priority></url>
+  <url><loc>estudos-cursos-tecnicos.html</loc><priority>0.8</priority></url>
   <url><loc>financas.html</loc><priority>0.8</priority></url>
+  <url><loc>financas-salario.html</loc><priority>0.8</priority></url>
+  <url><loc>financas-planejamento.html</loc><priority>0.8</priority></url>
+  <url><loc>financas-compras-mercado.html</loc><priority>0.8</priority></url>
+  <url><loc>financas-investimentos.html</loc><priority>0.8</priority></url>
+  <url><loc>financas-etfs.html</loc><priority>0.8</priority></url>
+  <url><loc>financas-trade-republic.html</loc><priority>0.8</priority></url>
+  <url><loc>financas-erros-comuns.html</loc><priority>0.8</priority></url>
   <url><loc>vida-na-italia.html</loc><priority>0.9</priority></url>
-  <url><loc>blog.html</loc><priority>0.7</priority></url>
-  <url><loc>contato.html</loc><priority>0.6</priority></url>
+  <url><loc>vida-dicas-praticas.html</loc><priority>0.8</priority></url>
+  <url><loc>vida-supermercado.html</loc><priority>0.8</priority></url>
+  <url><loc>vida-cultura-italiana.html</loc><priority>0.8</priority></url>
+  <url><loc>vida-transporte.html</loc><priority>0.8</priority></url>
+  <url><loc>vida-seguranca.html</loc><priority>0.8</priority></url>
+  <url><loc>vida-cidades.html</loc><priority>0.8</priority></url>
+  <url><loc>vida-familia-adaptacao.html</loc><priority>0.8</priority></url>
+  <url><loc>vida-moradia.html</loc><priority>0.8</priority></url>
+  <url><loc>blog.html</loc><priority>0.8</priority></url>
+  <url><loc>contato.html</loc><priority>0.8</priority></url>
+  <url><loc>documentos.html</loc><priority>0.9</priority></url>
+  <url><loc>documentos-passaporte.html</loc><priority>0.8</priority></url>
+  <url><loc>documentos-vistos.html</loc><priority>0.8</priority></url>
+  <url><loc>documentos-codice-fiscale.html</loc><priority>0.8</priority></url>
+  <url><loc>documentos-permesso-di-soggiorno.html</loc><priority>0.8</priority></url>
+  <url><loc>documentos-residenza.html</loc><priority>0.8</priority></url>
+  <url><loc>documentos-tessera-sanitaria.html</loc><priority>0.8</priority></url>
+  <url><loc>documentos-carta-identita.html</loc><priority>0.8</priority></url>
+  <url><loc>documentos-spid.html</loc><priority>0.8</priority></url>
+  <url><loc>documentos-conta-bancaria.html</loc><priority>0.8</priority></url>
+  <url><loc>documentos-conversao-cnh.html</loc><priority>0.8</priority></url>
+  <url><loc>documentos-aire.html</loc><priority>0.8</priority></url>
+  <url><loc>documentos-cidadania-italiana.html</loc><priority>0.8</priority></url>
+  <url><loc>documentos-checklist.html</loc><priority>0.8</priority></url>
 </urlset>
+
+
+
+
+
