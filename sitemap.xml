@@ -49,7 +49,88 @@
   <url><loc>vida-cidades.html</loc><priority>0.8</priority></url>
   <url><loc>vida-familia-adaptacao.html</loc><priority>0.8</priority></url>
   <url><loc>vida-moradia.html</loc><priority>0.8</priority></url>
+  <url><loc>cidades.html</loc><priority>0.9</priority></url>
+  <url><loc>cidades-mais-procuradas.html</loc><priority>0.8</priority></url>
+  <url><loc>cidades-mais-baratas.html</loc><priority>0.8</priority></url>
+  <url><loc>cidades-mais-caras.html</loc><priority>0.8</priority></url>
+  <url><loc>melhores-cidades-trabalho.html</loc><priority>0.8</priority></url>
+  <url><loc>melhores-cidades-estudar.html</loc><priority>0.8</priority></url>
+  <url><loc>melhores-cidades-familia.html</loc><priority>0.8</priority></url>
+  <url><loc>cidades-qualidade-vida.html</loc><priority>0.8</priority></url>
+  <url><loc>cidades-litoraneas.html</loc><priority>0.8</priority></url>
+  <url><loc>cidades-norte.html</loc><priority>0.8</priority></url>
+  <url><loc>cidades-centro.html</loc><priority>0.8</priority></url>
+  <url><loc>cidades-sul.html</loc><priority>0.8</priority></url>
+  <url><loc>comparador-cidades.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-milao.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-roma.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-torino.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-bologna.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-verona.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-firenze.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-padova.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-genova.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-parma.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-trento.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-bergamo.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-brescia.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-venezia.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-napoli.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-bari.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-palermo.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-catania.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-cagliari.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-aosta.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-mondovi.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-cuneo.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-novara.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-como.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-lecco.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-modena.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-reggio-emilia.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-rimini.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-pisa.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-siena.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-perugia.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-ancona.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-lecce.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-salerno.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-trieste.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-udine.html</loc><priority>0.8</priority></url>
+  <url><loc>cidade-bolzano.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte.html</loc><priority>0.9</priority></url>
+  <url><loc>transporte-cnh.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-conversao-cnh.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-comprar-carro.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-financiamento.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-aluguel.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-moto.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-scooter.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-combustivel.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-seguro.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-manutencao.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-trens.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-metro.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-onibus.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-taxi.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-apps.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-bicicleta.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-patinete.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-leis.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-multas.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-estacionamento.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-acessibilidade.html</loc><priority>0.8</priority></url>
+  <url><loc>transporte-aeroportos.html</loc><priority>0.8</priority></url>
   <url><loc>blog.html</loc><priority>0.8</priority></url>
+  <url><loc>ferramentas.html</loc><priority>0.9</priority></url>
+  <url><loc>ferramenta-custo-de-vida.html</loc><priority>0.8</priority></url>
+  <url><loc>ferramenta-conversor-euro.html</loc><priority>0.8</priority></url>
+  <url><loc>ferramenta-salario-liquido.html</loc><priority>0.8</priority></url>
+  <url><loc>ferramenta-comparador-cidades.html</loc><priority>0.8</priority></url>
+  <url><loc>ferramenta-checklist-mudanca.html</loc><priority>0.8</priority></url>
+  <url><loc>ferramenta-planejador-financeiro.html</loc><priority>0.8</priority></url>
+  <url><loc>ferramenta-aluguel.html</loc><priority>0.8</priority></url>
+  <url><loc>ferramenta-primeiros-30-dias.html</loc><priority>0.8</priority></url>
   <url><loc>contato.html</loc><priority>0.8</priority></url>
   <url><loc>documentos.html</loc><priority>0.9</priority></url>
   <url><loc>documentos-passaporte.html</loc><priority>0.8</priority></url>
@@ -65,7 +146,10 @@
   <url><loc>documentos-aire.html</loc><priority>0.8</priority></url>
   <url><loc>documentos-cidadania-italiana.html</loc><priority>0.8</priority></url>
   <url><loc>documentos-checklist.html</loc><priority>0.8</priority></url>
+  <url><loc>privacidade.html</loc><priority>0.5</priority></url>
+  <url><loc>termos.html</loc><priority>0.5</priority></url>
 </urlset>
+
 
 
 
